@@ -1,58 +1,62 @@
-# Foundary Local RAG System
+# Microsoft Foundry Local Samples
 
-A Retrieval-Augmented Generation (RAG) system developed using Microsoft Foundry Local during my Microsoft internship.
+A collection of AI applications developed during my Microsoft Internship using **Microsoft Foundry Local**.
 
-## Overview
+This repository demonstrates the core capabilities of Foundry Local, including local LLM inference, Retrieval-Augmented Generation (RAG), multi-agent systems, tool calling, speech transcription, and agent evaluation.
 
-This project demonstrates how a Large Language Model (LLM) can answer user questions using local documents instead of relying only on its pretrained knowledge. The application indexes documents, retrieves the most relevant information, and generates context-aware responses through a Retrieval-Augmented Generation (RAG) pipeline.
-
-The system runs entirely with Microsoft Foundry Local, enabling private and local AI inference without requiring cloud-based services.
+---
 
 ## Features
 
-- Local Retrieval-Augmented Generation (RAG)
-- Document indexing and semantic retrieval
-- Context-aware question answering
-- Local LLM inference using Microsoft Foundry Local
-- Fast and private document search
-- Simple and extensible architecture
+- Local Chat with Large Language Models
+- Single-Agent Applications
+- Multi-Agent Collaboration
+- Retrieval-Augmented Generation (RAG)
+- Tool Calling
+- Whisper Speech Transcription
+- AI Agent Evaluation
+- Fully Local AI Inference using Microsoft Foundry Local
+
+---
 
 ## Technologies
 
 - C#
-- .NET
+- .NET 9
 - Microsoft Foundry Local
 - Local Large Language Models (LLMs)
+
+---
 
 ## Project Structure
 
 ```
 csharp/
-├── ...
+│
+├── BasicChat.cs
+├── SingleAgent.cs
+├── MultiAgent.cs
+├── RagPipeline.cs
+├── ToolCalling.cs
+├── WhisperTranscription.cs
+├── AgentEvaluation.cs
+└── Program.cs
 ```
 
-## Getting Started
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/Melikearslan959/Foundary-Local-Rag-System.git
-```
-
-2. Open the project in Visual Studio.
-
-3. Restore dependencies.
-
-4. Run the application.
+---
 
 ## Purpose
 
-The objective of this project is to demonstrate the implementation of a local Retrieval-Augmented Generation (RAG) system using Microsoft Foundry Local. It highlights how enterprise AI applications can securely retrieve and generate responses from private knowledge sources while running entirely on local infrastructure.
+The purpose of this repository is to explore and demonstrate the capabilities of Microsoft Foundry Local for building AI-powered applications that run entirely on local hardware.
+
+The examples cover conversational AI, Retrieval-Augmented Generation (RAG), multi-agent workflows, speech transcription, tool integration, and evaluation techniques.
+
+---
 
 ## Author
 
 **Melike Zeynep Arslan**
 
-Electrical and Electronics Engineering Student
+Computer Engineering Student
 
-Microsoft Intern
+Microsoft Internship Project
